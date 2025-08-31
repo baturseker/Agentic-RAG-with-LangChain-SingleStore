@@ -1,0 +1,9 @@
+langchain-core
+langchain-openai
+langchain-community
+langchain
+singlestoredb
+wikipedia-api
+tiktoken
+numpy
+pandas
